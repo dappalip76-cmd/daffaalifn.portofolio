@@ -1,0 +1,97 @@
+/* LOGO, KONTAK, DAN TAMPILAN HP */
+nav {
+  align-items: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+html {
+  scroll-padding-top: 90px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  padding: 6px 12px;
+  border-radius: 10px;
+}
+.logo img {
+  height: 48px;
+  width: auto;
+}
+.kontak {
+  margin-top: 28px;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+  }
+  nav {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+  nav a {
+    margin-left: 12px;
+    display: inline-block;
+    padding: 10px 0;
+  }
+  nav a:first-child {
+    margin-left: 0;
+  }
+  .logo {
+    gap: 8px;
+    padding: 4px 8px;
+  }
+  .logo img {
+    height: 32px;
+  }
+  section,
+  footer {
+    padding: 64px 20px;
+  }
+  .hero {
+    padding-top: 90px;
+    text-align: center;
+    align-items: center;
+  }
+  .hero h1 {
+    font-size: 10vw;
+  }
+  .profil {
+    width: 200px;
+    height: 290px;
+    margin: 10px 0 24px;
+  }
+  .hero > div,
+  footer {
+    text-align: center;
+  }
+  .btn {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    margin: 10px auto;
+  }
+  dl div {
+    flex-direction: column;
+    gap: 2px;
+  }
+  dd {
+    text-align: left;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
