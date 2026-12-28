@@ -1,3 +1,8 @@
+// SELALU MULAI DARI ATAS SAAT DIBUKA
+history.scrollRestoration = "manual";
+if (location.hash) history.replaceState(null, "", location.pathname);
+addEventListener("load", () => scrollTo({ top: 0, behavior: "instant" }));
+
 // SOROTAN KURSOR, BAR GULIR, KARTU 3D, DAN PARTIKEL
 const hero = document.getElementById("hero");
 hero.onpointermove = (e) => {
