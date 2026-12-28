@@ -33,7 +33,7 @@ const TENTANG = {
       "Perangkat",
       "CorelDRAW, Photoshop, Premiere Pro, Lightroom, DaVinci Resolve, CapCut, Canva",
     ],
-    ["Organization experience", "[Nama organisasi], [jabatan], [tahun]"],
+    ["Organization experience", "MMTC Radio Yogyakarta, Head Of Technical Division, 2026/2027"],
   ],
 };
 
