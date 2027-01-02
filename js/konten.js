@@ -8,32 +8,32 @@ const PEMBUKA = {
   namaDepan: "Daffa Alif",
   namaBelakang: "Natrifahrizal",
   kalimat:
-    "Mahasiswa Penyiaran yang menghidupkan ide menjadi cerita lewat broadcast, desain grafis, dan fotografi.",
+    "Seorang mahasiswa Manajemen Produksi Siaran STMM Yogyakarta dengan kemampuan yang baik dalam penyiaran dan berfokus pada kepemimpinan produksi. Berpengalaman di bidang produksi siaran televisi atau radio, broadcasting, dan multimedia, mencakup manajemen kru, penjadwalan, dan alur kerja pra hingga pascaproduksi.",
 };
 
 /* ===== 2. JUDUL-JUDUL ===== */
 const JUDUL = {
   tabBrowser: "Portofolio Daffa Alif Natrifahrizal",
-  tentang: "Tentang saya",
-  karya: "Working experience",
+  tentang: "Tentang Saya",
+  karya: "Working Experience",
   broadcast: "Broadcast",
-  desain: "Graphic design",
+  desain: "Graphic Design",
   foto: "Photography",
-  kontak: "Mari bekerja bersama",
+  kontak: "Mari Bekerja Bersama",
 };
 
 /* ===== 3. TENTANG SAYA ===== */
 const TENTANG = {
   cerita:
-    "Halo! Saya Daffa Alif Natrifahrizal, biasa disapa Dappa. Sebagai mahasiswa Penyiaran di Sekolah Tinggi Multimedia Yogyakarta, saya memilih graphic design, photography, dan videography sebagai cara saya berkomunikasi. Bagi saya, visual bukan sekadar keindahan estetika, melainkan media kreatif untuk menghidupkan sebuah ide menjadi cerita yang berkesan. Setiap proses produksi punya tantangan dan cerita uniknya sendiri, dan itu membentuk saya menjadi pribadi yang senang bekerja dengan detail, berpikir kreatif, serta antusias mempelajari hal baru di industri media.",
+    "Hallo ! Saya Daffa Alif Natrifahrizal, biasa di sapa Dappa. Saya mahasiswa Manajemen Produksi Siaran di Sekolah Tinggi Multimedia Yogyakarta dengan ketertarikan pada produksi televisi dan radio. Saya terbiasa dalam menyusun konsep program atau sebuah acara mulai dari pra produksi sampai dengan pasca produksi, saya juga terbiasa mengelola kru dan memastikan komunikasi agar setiap bagian tim divisi bergerak sesuai rencana / timeline. Bagi saya dalam hal penyiaran bukan sekedar menayangkan sesuatu, tetapi juga menjadi salah satu media komunikasi yang relevan dan berkesan bagi para penonton maupun pendengar. Kemampuan desain grafis, fotografi, dan videografi menjadi nilai tambah saya dalam mewujudkan sebuah program siaran.",
   rincian: [
     ["Pendidikan", "Penyiaran, Sekolah Tinggi Multimedia Yogyakarta"],
-    ["Bidang", "Broadcast, desain grafis, fotografi, videografi"],
+    ["Bidang", "Broadcast, Desain Grafis, Fotografi, Videografi"],
     [
       "Perangkat",
       "CorelDRAW, Photoshop, Premiere Pro, Lightroom, DaVinci Resolve, CapCut, Canva",
     ],
-    ["Organization experience", "MMTC Radio Yogyakarta, Head Of Technical Division, 2026/2027"],
+    ["Organization Experience", "MMTC Radio Yogyakarta, Head Of Technical Division, 2025/2026"],
   ],
 };
 
